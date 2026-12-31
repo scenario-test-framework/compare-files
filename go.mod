@@ -2,7 +2,7 @@ module github.com/scenario-test-framework/compare-files
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/dlclark/regexp2 v1.12.0
